@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.obsidian/
+data/
+*.sqlite
+*.sqlite.gz
+*.tmp
+.env
